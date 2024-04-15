@@ -9,7 +9,7 @@ ShoppingListFactory. Esta abordagem permite estender o comportamento do sistema 
 
 Se você quiser adicionar um novo tipo de lista, basta criar uma nova classe que implemente ListSubject e ListFactory, sem precisar modificar a classe existente.
 
-# Princípio da Inversão de Dependência (DIP):
+# Princípio da Inversão de Dependência (DIP)
 
 
 A dependência entre as classes é invertida por meio do uso de interfaces. Por exemplo, a classe ShoppingApp depende da interface ListObserver, não de uma implementação concreta. Isso permite que diferentes tipos de observadores possam ser utilizados sem alterar o código da ShoppingApp. 
