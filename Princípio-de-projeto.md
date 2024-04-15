@@ -1,6 +1,6 @@
 # Princípio Aberto-Fechado (OCP)
 
-Dar para ver o princípio aberto-fechado em ação na implementação da interface ListFactory e suas diferentes implementações, como 
+É possível ver o princípio aberto-fechado em ação na implementação da interface ListFactory e suas diferentes implementações, como 
 ShoppingListFactory. Esta abordagem permite estender o comportamento do sistema sem modificar o código existente.
 
 ![1](https://github.com/SamuelAugusto633/shopping/assets/118021510/b3445dbb-4504-4276-b1cc-b7e1fe951573)
