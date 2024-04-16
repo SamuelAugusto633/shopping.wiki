@@ -196,7 +196,6 @@ Em resumo, a implementação do Builder Pattern na classe ProductBuilder oferece
 
 
 O Command Pattern é implementado na classe DeleteListCommand, que encapsula a ação de excluir uma lista. Ela implementa a interface ActionListener, fornecendo um objeto de comando que pode ser executado quando necessário.
-Após cada trecho de código, você pode incluir uma descrição explicando como a implementação corresponde ao padrão ou princípio de projeto mencionado. Isso ajudará a ilustrar como seu código segue esses conceitos e facilitará a criação do documento.
 
 ![1](https://github.com/SamuelAugusto633/shopping/assets/118021510/21c02d04-f723-41b6-80d1-78d93c0ba094)
 
