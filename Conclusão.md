@@ -8,11 +8,11 @@
 
 4	Gerenciamento de Exceções: Lidar adequadamente com exceções é fundamental para garantir a robustez e a confiabilidade do sistema. 
 
-5	Planejamento Antes da Implementação: Antes de começar a escrever código, é essencial planejar a arquitetura do sistema e a escolha das tecnologias a serem utilizadas. Neste projeto, a decisão de desenvolver uma versão web em vez de um aplicativo Android foi tomada após considerar as limitações de hardware e o objetivo do projeto. O que foi uma ao experiência para projetos futuros a parte de pesquisa deve ser feita com mais cautela. 
+5	Planejamento Antes da Implementação: Antes de começar a escrever código, é essencial planejar a arquitetura do sistema e a escolha das tecnologias a serem utilizadas. Neste projeto, a decisão de desenvolver uma versão desktop em vez de um aplicativo Android foi tomada após considerar as limitações de hardware e o objetivo do projeto. O que foi uma ao experiência para projetos futuros a parte de pesquisa deve ser feita com mais cautela. 
 
 ## Dificuldades encontradas:
 
-1	Limitações de Hardware: As limitações de desempenho do hardware impactaram a escolha da plataforma de desenvolvimento, levando à decisão de criar uma versão web do aplicativo em vez de uma versão para dispositivos Android.
+1	Limitações de Hardware: As limitações de desempenho do hardware impactaram a escolha da plataforma de desenvolvimento, levando à decisão de criar uma versão desktop do aplicativo em vez de uma versão para dispositivos Android.
 
 2	Complexidade da Plataforma de Desenvolvimento: A complexidade do Android Studio, especialmente em um hardware menos potente, dificultou a configuração e o desenvolvimento do aplicativo para dispositivos Android, influenciando assim a decisão de mudar para uma abordagem web.
 
