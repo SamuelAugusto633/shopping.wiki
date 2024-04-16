@@ -66,8 +66,7 @@ Neste trecho, a lista é removida da lista de lists, que é uma lista de ListSub
 
 Este princípio afirma que os objetos de um programa devem ser substituíveis por instâncias de suas subtipos sem afetar a funcionamento do programa. No código, você pode ver isso em ação quando as subclasses são usadas em vez de suas classes base sem causar problemas de funcionamento.
 
-Por exemplo:
-ShoppingList é uma subclasse de ListSubject, e é usada onde ListSubject é esperada sem afetar a funcionalidade do programa.
+
 
 
 
