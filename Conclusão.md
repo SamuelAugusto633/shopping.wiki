@@ -14,7 +14,7 @@
 
 1	Limitações de Hardware: As limitações de desempenho do hardware impactaram a escolha da plataforma de desenvolvimento, levando à decisão de criar uma versão desktop do aplicativo em vez de uma versão para dispositivos Android.
 
-2	Complexidade da Plataforma de Desenvolvimento: A complexidade do Android Studio, especialmente em um hardware menos potente, dificultou a configuração e o desenvolvimento do aplicativo para dispositivos Android, influenciando assim a decisão de mudar para uma abordagem web.
+2	Complexidade da Plataforma de Desenvolvimento: A complexidade do Android Studio, especialmente em um hardware menos potente, dificultou a configuração e o desenvolvimento do aplicativo para dispositivos Android, influenciando assim a decisão de mudar para uma abordagem desktop.
 
 3	Adaptação a Novos Conceitos: A compreensão e aplicação de novos conceitos, como padrões de projeto e princípios de design, exigiram um tempo de aprendizado inicial e experimentação para se familiarizar com as melhores práticas e aplicá-las de forma eficaz no código.
 
